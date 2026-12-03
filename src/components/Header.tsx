@@ -52,7 +52,7 @@ function Header() {
               </svg>
             </a>
             <a
-              href="mailto:landers.mike@gmail.com"
+              href="mailto:mike@landers.dev"
               className="inline-flex items-center gap-2 border border-base-500 hover:border-primary-400 text-base-200 hover:text-primary-400 font-semibold text-base px-7 py-3.5 rounded-lg transition-all duration-200"
             >
               Get in Touch
