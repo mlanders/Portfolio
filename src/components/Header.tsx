@@ -52,10 +52,16 @@ function Header() {
               </svg>
             </a>
             <a
-              href="mailto:landers.mike@gmail.com"
+              href="mailto:mike@landers.dev"
               className="inline-flex items-center gap-2 border border-base-500 hover:border-primary-400 text-base-200 hover:text-primary-400 font-semibold text-base px-7 py-3.5 rounded-lg transition-all duration-200"
             >
               Get in Touch
+            </a>
+            <a
+              href="/services"
+              className="inline-flex items-center rounded-lg px-3 py-3.5 font-semibold text-primary-400 underline underline-offset-4 hover:text-primary-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+            >
+              Services
             </a>
           </div>
         </div>
