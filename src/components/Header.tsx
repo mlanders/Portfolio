@@ -57,12 +57,6 @@ function Header() {
             >
               Get in Touch
             </a>
-            <a
-              href="/services"
-              className="inline-flex items-center rounded-lg px-3 py-3.5 font-semibold text-primary-400 underline underline-offset-4 hover:text-primary-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
-            >
-              Services
-            </a>
           </div>
         </div>
 
