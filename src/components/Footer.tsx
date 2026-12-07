@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+
 const socials = [
   { label: "GitHub",   href: "https://github.com/mlanders",         icon: "fab fa-github" },
   { label: "LinkedIn", href: "https://linkedin.com/in/mikelanders/", icon: "fab fa-linkedin" },
@@ -6,8 +8,17 @@ const socials = [
 ];
 
 function Footer() {
+  useEffect(() => {
+    // The contact target mounts after the browser first processes an incoming fragment.
+    if (window.location.hash === "#contact") {
+      const contact = document.getElementById("contact");
+      contact?.focus();
+      contact?.scrollIntoView();
+    }
+  }, []);
+
   return (
-    <footer id="contact" className="bg-base-800 border-t border-base-700 py-24 px-8">
+    <footer id="contact" tabIndex={-1} aria-labelledby="contact-heading" className="bg-base-800 border-t border-base-700 py-24 px-8">
       <div className="max-w-4xl mx-auto">
 
         {/* Section label */}
@@ -15,7 +26,7 @@ function Footer() {
           04 // contact
         </div>
 
-        <h2 className="text-5xl font-black text-white mb-6">Get In Touch</h2>
+        <h2 id="contact-heading" className="text-5xl font-black text-white mb-6">Get In Touch</h2>
         <p className="text-base-300 text-lg mb-12 max-w-xl">
           Open to new opportunities. Drop me a line and I'll get back to you.
         </p>
